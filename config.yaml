@@ -1,0 +1,18 @@
+# Configuración de los dominios técnicos soportados por el sistema.
+# Para añadir un nuevo dominio, copia la estructura de uno existente y
+# asegúrate de que el nombre del dominio (ej. "latex") esté presente
+# en las descripciones de las tareas para que el orquestador pueda identificarlo.
+
+dominios:
+  latex:
+    nombre: latex
+    extension: tex
+    knowledge_base: knowledge_base/latex_knowledge.json
+    validation_commands:
+      - ["pdflatex", "-interaction=nonstopmode", "-output-directory={workspace}", "{filepath}"]
+  python:
+    nombre: python
+    extension: py
+    knowledge_base: knowledge_base/python_knowledge.json
+    validation_commands:
+      - ["python", "-m", "py_compile", "{filepath}"]

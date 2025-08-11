@@ -1,0 +1,9 @@
+[
+  {
+    "dominio": "python",
+    "tipo": "funcion",
+    "etiquetas": ["hello world", "print", "basico"],
+    "contenido": "def hello_world():\n    print(\"Hello, World!\")\n\nhello_world()",
+    "descripción": "Una función simple que imprime 'Hello, World!' y la llama."
+  }
+]

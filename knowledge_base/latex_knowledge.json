@@ -1,0 +1,23 @@
+[
+  {
+    "dominio": "latex",
+    "tipo": "tabla",
+    "etiquetas": ["tabular", "bordes", "alineacion"],
+    "contenido": "\\begin{tabular}{|l|c|r|}\n\\hline\nColumna 1 & Columna 2 & Columna 3 \\\\\n\\hline\nFila 1 Izq & Centro & Derecha \\\\\nFila 2 Izq & Centro & Derecha \\\\\n\\hline\n\\end{tabular}",
+    "descripción": "Una tabla de ejemplo en LaTeX con 3 columnas, bordes y alineación específica (izquierda, centro, derecha)."
+  },
+  {
+    "dominio": "latex",
+    "tipo": "ecuacion",
+    "etiquetas": ["equation", "matematicas", "integral"],
+    "contenido": "\\begin{equation}\n\\int_{a}^{b} x^2 dx = \\frac{b^3 - a^3}{3}\n\\end{equation}",
+    "descripción": "Una ecuación de ejemplo en LaTeX que muestra una integral definida."
+  },
+  {
+    "dominio": "latex",
+    "tipo": "documento_completo",
+    "etiquetas": ["plantilla", "articulo", "preambulo"],
+    "contenido": "\\documentclass{article}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amsmath}\n\n\\title{Título de Ejemplo}\n\\author{Autor}\n\\date{\\today}\n\n\\begin{document}\n\n\\maketitle\n\n\\section{Introducción}\nAquí va el contenido.\n\n% Inserte aquí otros elementos como tablas o ecuaciones\n\n\\end{document}",
+    "descripción": "Una plantilla básica para un documento completo en LaTeX de tipo 'article', incluyendo preámbulo y paquetes comunes."
+  }
+]
